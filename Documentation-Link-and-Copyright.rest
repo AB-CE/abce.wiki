@@ -1,8 +1,10 @@
 The full API documentation can be found here:
+---------------------------------------------
 
 http://davoudtaghawinejad.github.com/abce/#
 
 Copyright 2012 Davoud Taghawi-Nejad
+-----------------------------------
 
    ABCE is open-source software. If you are using ABCE for your 
    research you are kindly requested the quote the use of this 
